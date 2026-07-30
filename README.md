@@ -7,7 +7,7 @@
 
 ## 🚀 Getting Started
 ### 1. Database Setup
-1. Create a new database in MySQL named `todo_db`.
+1. Create a new database in MySQL named `todo_app`.
 2. Import the database structure from `backend/db.sql`.
 
 ### 2. Backend Setup (PHP Native)
