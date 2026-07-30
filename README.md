@@ -19,3 +19,7 @@
 1. Open your terminal and navigate to the frontend directory
 2. npm install
 3. npm run dev
+
+### 4. Akun Testing
+username: admin
+password: admin
